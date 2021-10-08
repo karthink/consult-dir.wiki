@@ -4,6 +4,7 @@ Additional configuration
 
 Here is a command to quickly switch directories in eshell that piggybacks on consult-dir:
 
+![2021-10-08-165543_960x588_scrot](https://user-images.githubusercontent.com/8607532/136636122-b7d2072c-d090-4ea6-8d53-81822005e8ae.png)
 [Demo](https://user-images.githubusercontent.com/8607532/136635900-2a18cf48-69f6-455b-82d3-bab45f14d80a.mp4)
 
 ```elisp
