@@ -29,6 +29,8 @@ It combines the existing consult-dir sources with eshell's cd history.
 
 ## Docker containers using TRAMP
 
+Requires the [docker-tramp](https://github.com/emacs-pe/docker-tramp.el) package.
+
 ```elisp
 (defun consult-dir--tramp-docker-hosts ()
   "Get a list of hosts from docker."
@@ -56,6 +58,8 @@ It combines the existing consult-dir sources with eshell's cd history.
 ```
 
 ## Directories visited in the shell using FASD
+
+Requires [fasd](https://github.com/clvv/fasd) to be available in your shell environment.
 
 ```elisp
 ;; A function that returns a list of directories
