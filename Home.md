@@ -1,6 +1,6 @@
-Additional Directory Sources
+# Additional Directory Sources
 
-# Directories visited in eshell
+## Directories visited in eshell
 
 Here is a command to quickly switch directories in eshell that piggybacks on consult-dir:
 
@@ -27,7 +27,7 @@ It combines the existing consult-dir sources with eshell's cd history.
                      (completing-read "cd: " eshell-dirs)))))))
 ```
 
-# Docker containers using TRAMP
+## Docker containers using TRAMP
 
 ```elisp
 (defun consult-dir--tramp-docker-hosts ()
@@ -55,7 +55,7 @@ It combines the existing consult-dir sources with eshell's cd history.
 (add-to-list 'consult-dir-sources 'consult-dir--source-tramp-docker t)
 ```
 
-# Directories visited in the shell using FASD
+## Directories visited in the shell using FASD
 
 ```elisp
 ;; A function that returns a list of directories
